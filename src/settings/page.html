@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>RingView Settings</title>
+  <style>%%STYLES%%</style>
+</head>
+<body>
+  <main>
+    <p class="section-title">Account</p>
+    <div class="group">
+      <div class="row status">
+        <span>Connection</span>
+        <span id="connection-status" class="status-value">Not connected</span>
+      </div>
+    </div>
+
+    <button id="connect" class="primary" type="button">Connect account</button>
+
+    <section id="disconnect-section" hidden>
+      <p class="section-title">Data</p>
+      <div class="group">
+        <button id="disconnect" class="row destructive" type="button">
+          Disconnect and delete
+        </button>
+      </div>
+      <p class="footnote">
+        Revokes access and deletes the token and cached RingView data from this paired phone.
+      </p>
+    </section>
+
+    <p class="footnote privacy">
+      <strong>About your data</strong>
+      RingView stores the access token and cached summaries only on this paired phone.
+      The token is never sent to the watch.
+    </p>
+  </main>
+  <script>window.RINGVIEW_SETTINGS = %%PAGE_DATA%%;</script>
+  <script>%%CLIENT_SCRIPT%%</script>
+</body>
+</html>

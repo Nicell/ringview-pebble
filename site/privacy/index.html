@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy — RingView</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <main class="shell legal">
+    <a class="brand" href="../"><span class="mark" aria-hidden="true"></span>RingView</a>
+    <h1>Privacy</h1>
+    <p>Effective July 15, 2026</p>
+    <h2>Who operates RingView</h2>
+    <p>RingView is an open-source Pebble application operated by Nick Winans. This policy applies to the RingView watch app, its paired-phone companion, and this website.</p>
+    <h2>What RingView accesses</h2>
+    <p>After you choose to connect and authorize access through Oura, RingView requests only Oura’s <strong>daily</strong> and <strong>heartrate</strong> permissions. It uses that access solely to retrieve and display your recent readiness, sleep, activity, stress/recovery, and heart-rate summaries on your Pebble. It does not request profile, email, workout, tag, session, location, or other Oura permissions.</p>
+    <h2>Processing and sharing</h2>
+    <p>RingView has no account system or backend. API requests go directly from the paired device to Oura over HTTPS, and responses are processed on that device. RingView does not sell your data or share it with advertisers, data brokers, or other third parties. Only compact scores, durations, downsampled history values, data dates, status, and a last-updated timestamp are sent to your watch. The access token is never sent to the watch.</p>
+    <h2>Storage and retention</h2>
+    <p>The OAuth access token and cached display data remain in PebbleKit JS storage on your paired device. An expired token is not used. Cached values are kept only to provide RingView’s last-known display and are replaced when newer data is retrieved or removed when you use <strong>Disconnect and delete</strong>. The watch stores the same minimal last-known display values. RingView does not retain Oura data on a server.</p>
+    <h2>Deletion and revocation</h2>
+    <p>PebbleKit JS storage may survive uninstalling and reinstalling a watch app. To revoke RingView’s access and remove its stored token and cached data, open RingView’s settings in the Pebble mobile app and use <strong>Disconnect and delete</strong>. RingView immediately clears its paired-device storage, asks Oura to revoke the token, and tells the watch to clear its cache on the next connection. Uninstalling the watch app clears its watch-side storage.</p>
+    <h2>Tracking</h2>
+    <p>This site has no analytics, advertising, trackers, cookies, or backend calls. It is not involved in normal RingView authorization. During connection, RingView’s embedded settings view communicates directly with Oura’s authorization service.</p>
+    <h2>Changes</h2>
+    <p>This policy may be updated to reflect changes to RingView. The effective date above will be revised when that happens.</p>
+    <h2>Contact</h2>
+    <p>Questions may be sent to <a href="mailto:ringview@winans.io">ringview@winans.io</a>.</p>
+    <footer><a href="../">RingView</a><a href="../terms/">Terms</a></footer>
+  </main>
+</body>
+</html>

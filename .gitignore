@@ -1,0 +1,18 @@
+build/
+node_modules/
+.lock-waf_*
+.DS_Store
+*.pbw
+pebble_screenshot_*.png
+screenshots/emulator-*.png
+__pycache__/
+
+# Keep the curated native store sets; full UI galleries and review sheets are
+# local visual-QA artifacts.
+screenshots/gabbro/
+screenshots/emery/
+screenshots/*-contact-sheet.png
+screenshots/store/*-contact-sheet.png
+
+# Canonical third-party device frames are fetched by the store-art generator.
+store-assets/source/repebble-*.png

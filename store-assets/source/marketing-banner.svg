@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="720" height="320" viewBox="0 0 720 320">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2231"/>
+      <stop offset="1" stop-color="#050b11"/>
+    </linearGradient>
+    <clipPath id="gabbro-screen">
+      <circle cx="500" cy="160" r="83"/>
+    </clipPath>
+    <clipPath id="emery-screen">
+      <rect x="591" y="89" width="127" height="153" rx="14"/>
+    </clipPath>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="7" stdDeviation="8" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+
+  <rect width="720" height="320" fill="url(#background)"/>
+
+  <g transform="translate(36 28)">
+    <circle cx="27" cy="27" r="22" fill="none" stroke="#4fc5f2" stroke-width="9"/>
+    <circle cx="27" cy="27" r="10" fill="none" stroke="#a4eb63" stroke-width="6"/>
+  </g>
+  <text x="102" y="67" fill="#f7f9fb"
+        font-family="SF Pro Display, Helvetica, Arial, sans-serif"
+        font-size="32" font-weight="750">RingView</text>
+
+  <text x="36" y="154" fill="#f7f9fb"
+        font-family="SF Pro Display, Helvetica, Arial, sans-serif"
+        font-size="38" font-weight="720">Daily health,</text>
+  <text x="36" y="198" fill="#f7f9fb"
+        font-family="SF Pro Display, Helvetica, Arial, sans-serif"
+        font-size="38" font-weight="720">at a glance.</text>
+
+  <!-- RePebble's current native Emery frame and exact screenshot alignment. -->
+  <g filter="url(#shadow)">
+    <image x="591" y="89" width="127" height="153"
+           xlink:href="../../screenshots/store/emery/02-sleep-last-night.png"
+           preserveAspectRatio="none" clip-path="url(#emery-screen)"/>
+    <image x="544" y="3" width="222" height="318"
+           xlink:href="repebble-emery.png" preserveAspectRatio="none"/>
+  </g>
+
+  <!-- Round 2 is foregrounded and uses RePebble's native Gabbro frame. -->
+  <g filter="url(#shadow)">
+    <image x="417" y="77" width="166" height="166"
+           xlink:href="../../screenshots/store/gabbro/01-readiness.png"
+           preserveAspectRatio="none" clip-path="url(#gabbro-screen)"/>
+    <image x="378" y="-10" width="244" height="340"
+           xlink:href="repebble-gabbro.png" preserveAspectRatio="none"/>
+  </g>
+</svg>

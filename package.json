@@ -1,0 +1,86 @@
+{
+  "name": "ringview-pebble",
+  "description": "An independent Pebble app for selected Oura health summaries.",
+  "author": "Nick Winans",
+  "version": "0.1.0",
+  "license": "MIT",
+  "homepage": "https://ringview.winans.io/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nicell/ringview-pebble.git"
+  },
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "scripts": {
+    "generate": "node scripts/generate_shared.js",
+    "pretest": "npm run generate",
+    "test": "NODE_NO_WARNINGS=1 node --test tests/*.test.js && npm run test:native",
+    "test:native": "cc -std=c11 -Wall -Wextra -Werror -Isrc/c src/c/app_state.c src/c/freshness.c src/c/navigation.c src/c/protocol.c src/c/transition.c tests/native_test.c -o /tmp/ringview-native-tests && /tmp/ringview-native-tests",
+    "emulator": "sh scripts/emulator.sh"
+  },
+  "dependencies": {},
+  "pebble": {
+    "displayName": "RingView",
+    "uuid": "fd4eba65-5fbc-4ddf-8928-1de3825dd0b9",
+    "projectType": "native",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "gabbro",
+      "emery"
+    ],
+    "capabilities": [
+      "configurable"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "messageKeys": {
+      "REQUEST_ID": 1,
+      "READY": 2,
+      "STATE": 3,
+      "HAS_DATA": 4,
+      "SLEEP_SCORE": 5,
+      "READINESS_SCORE": 6,
+      "ACTIVITY_SCORE": 7,
+      "UPDATED_AT": 8,
+      "DATA_DAY": 9,
+      "HEART_RATE_BPM": 10,
+      "TEMPERATURE_TENTHS": 11,
+      "STEPS": 12,
+      "STRESS_HIGH_MINUTES": 13,
+      "RECOVERY_HIGH_MINUTES": 14,
+      "STRESS_SUMMARY": 15,
+      "SLEEP_TOTAL_MINUTES": 16,
+      "SLEEP_AWAKE_MINUTES": 17,
+      "SLEEP_REM_MINUTES": 18,
+      "SLEEP_LIGHT_MINUTES": 19,
+      "SLEEP_DEEP_MINUTES": 20,
+      "READINESS_HISTORY": 21,
+      "SLEEP_HISTORY": 22,
+      "ACTIVITY_HISTORY": 23,
+      "SLEEP_MINUTES_HISTORY": 24,
+      "HEART_RATE_HISTORY": 25,
+      "STRESS_HISTORY": 26,
+      "RECOVERY_HISTORY": 27,
+      "READINESS_DAY": 28,
+      "SLEEP_DAY": 29,
+      "ACTIVITY_DAY": 30,
+      "HEART_RATE_DAY": 31,
+      "STRESS_DAY": 32,
+      "SLEEP_DETAIL_DAY": 33
+    },
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "menu-icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
