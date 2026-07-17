@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="store-assets/marketing-banner.png" alt="RingView for Pebble" width="720">
+  <a href="https://apps.repebble.com/861415a105c74b7cb81ae436">
+    <img src="store-assets/marketing-banner.png" alt="RingView for Pebble" width="720">
+  </a>
 </p>
 
 # RingView for Pebble
@@ -7,6 +9,8 @@
 RingView is an independent interactive Pebble app and phone companion for recent Oura readiness, sleep, activity, heart-rate, and stress summaries. It targets Pebble Round 2 (`gabbro`) and Pebble Time 2 (`emery`).
 
 RingView is not affiliated with or endorsed by Oura Health Oy. It is a compact companion display, not a replacement for Oura products or a medical device.
+
+[Download on the Pebble App Store](https://apps.repebble.com/861415a105c74b7cb81ae436)
 
 ## Architecture
 

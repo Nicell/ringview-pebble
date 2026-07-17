@@ -145,6 +145,14 @@ h2 {
   text-decoration: none;
 }
 
+.button-primary {
+  color: var(--background);
+  border-color: var(--sleep);
+  background: var(--sleep);
+}
+
+.button-primary:hover { background: var(--activity); border-color: var(--activity); }
+
 .button-secondary {
   color: var(--ink);
   border-color: var(--sleep);
@@ -152,13 +160,6 @@ h2 {
 }
 
 .button-secondary:hover { background: #082435; }
-
-.button-disabled {
-  color: #777;
-  border-color: var(--line);
-  background: #111;
-  cursor: not-allowed;
-}
 
 a:focus-visible {
   outline: 2px solid var(--activity);

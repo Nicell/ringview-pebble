@@ -2,7 +2,7 @@
   "name": "ringview-pebble",
   "description": "An independent Pebble app for selected Oura health summaries.",
   "author": "Nick Winans",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "license": "MIT",
   "homepage": "https://ringview.winans.io/",
   "repository": {

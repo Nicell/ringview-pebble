@@ -8,7 +8,8 @@
 - **Privacy:** https://ringview.winans.io/privacy/
 - **Terms:** https://ringview.winans.io/terms/
 - **Source:** https://github.com/Nicell/ringview-pebble
-- **Version:** 0.1.0
+- **App Store:** https://apps.repebble.com/861415a105c74b7cb81ae436
+- **Version:** 1.0.0
 - **Platforms:** Pebble Round 2 (Gabbro), Pebble Time 2 (Emery)
 
 ## Short description
